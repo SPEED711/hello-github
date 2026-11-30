@@ -1,25 +1,56 @@
 # hello-github
 
-一个用于练习 GitHub 完整流程的示例仓库。
+一个用于练习 Git、GitHub 和 Python 基础的入门仓库。
 
-## 这次练习包含
+## 第一次 Python 练习
 
-1. 本地初始化 Git 仓库
-2. 编写项目文件并完成首次提交
-3. 关联 GitHub 远程仓库
-4. 推送到远程并验证
+本项目面向 Python 初学者，先使用 Python 自带的标准库，不需要安装第三方包。
 
-## 运行
+### 环境检查（Windows PowerShell）
 
-```bash
-python hello.py
+```powershell
+py --version
 ```
+
+### 运行示例程序
+
+```powershell
+py src/main.py
+```
+
+### 运行练习测试
+
+```powershell
+py -m unittest discover -s tests -v
+```
+
+如果测试显示 `OK`，说明当前基础练习通过。
 
 ## 目录结构
 
-```
+```text
 .
-├── hello.py      # 示例脚本
-├── .gitignore    # 忽略规则
-└── README.md     # 项目说明
+├── hello.py
+├── src/
+│   └── main.py
+├── exercises/
+│   └── week01/
+│       ├── README.md
+│       └── exercise.py
+├── tests/
+│   └── test_exercise.py
+├── requirements.txt
+├── .gitignore
+└── README.md
 ```
+
+## 学习建议
+
+1. 先运行程序，不急着修改代码。
+2. 阅读每个函数，理解输入、处理和返回值。
+3. 按照 `exercises/week01/README.md` 完成挑战。
+4. 每完成一项就运行测试，观察结果。
+
+## 原有 GitHub 流程练习
+
+仓库根目录的 `hello.py` 保留为最初的 GitHub 示例程序。
